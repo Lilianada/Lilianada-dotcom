@@ -133,7 +133,7 @@ export const navSections = [
     { id: 'experience', label: 'Experience' },
     { id: 'projects', label: 'Projects' },
     { id: 'stacks', label: 'Stacks' },
-    { id: 'now', label: 'Now' },
+    { id: 'collab', label: 'Collab' },
     { id: 'contact', label: 'Contact' }
 ];
 
@@ -142,7 +142,7 @@ export const desSections = [
     { id: 'desktop-experiences', label: 'Experience' },
     { id: 'desktop-projects', label: 'Projects' },
     { id: 'desktop-stacks', label: 'Stacks' },
-    { id: 'desktop-now', label: 'Now' },
+    { id: 'desktop-collab', label: 'Collab' },
     { id: 'desktop-contact', label: 'Contact' }
 ];
 

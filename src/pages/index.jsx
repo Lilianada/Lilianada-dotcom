@@ -12,6 +12,7 @@ import Footer from "../components/Footer";
 import PurchaseButton from "../components/PurchaseButton";
 import Section from "../components/Section";
 import { motion } from "framer-motion";
+import Collab from "../components/Collab";
 
 const Home = () => {
   const { theme } = useTheme();
@@ -43,7 +44,7 @@ const Home = () => {
             <Experience />
             <Projects />
             <Stack />
-            <Now />
+            <Collab />
             <Footer />
           </div>
           <PurchaseButton />
@@ -83,8 +84,8 @@ const Home = () => {
           <Section id="desktop-stacks">
             <Stack />
           </Section>
-          <Section id="desktop-now">
-            <Now />
+          <Section id="desktop-collab">
+            <Collab />
           </Section>
           <Section id="desktop-contact">
             <Contact />

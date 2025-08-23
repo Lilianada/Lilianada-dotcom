@@ -14,23 +14,13 @@ const About = () => {
 
         <div className={`space-y-6 text-sm font-normal`}>
           <p className="leading-7">
-            Having spent over four years as a MERN Stack Developer, I
-            transitioned into{" "}
-            <span style={{ color: theme.accent }}>Product Management</span>,
-            where I now specialize in managing the design and development of
-            digital solutions and experiences.
+            With over four years of experience building websites and digital tools, I focus on creating smooth, easy-to-use online experiences that help people and businesses succeed. While my background is in web development, turning ideas and designs into working websites. I have also grown my skills in managing projects to ensure every product truly meets users’ needs.
           </p>
           <p className="leading-7">
-            Currently, I work at Building Bloques Creative Studio, a digital and
-            visual studio where I lead the development team as a  <span style={{ color: theme.accent }}>Product
-            Manager</span>. We focus on crafting tailored solutions for a diverse range
-            of brands and businesses, creating exceptional experiences through
-            the digital products we design and build.
+            I’m the founder of <span style={{ color: theme.accent }}>Building Bloques Creative Studio</span>, where I lead teams that design and build custom digital solutions for brands and businesses. From shaping ideas to delivering the final product, I handle everything to make sure the end result is effective, visually appealing, and user-friendly.
           </p>
           <p className="leading-7">
-            When I’m not coding or exploring new designs, I am at the gym
-            hitting new PRs and on Instagram encouraging women in to becoming
-            the fittest versions of themselves.
+            I’m currently open to opportunities as a <span style={{ color: theme.accent }}>Frontend Developer</span>, where I can help teams create great products that people love to use. I’m also interested in roles that combine product management and design, especially where I can help connect the dots between what users want, how a product looks, and how it’s built.
           </p>
         </div>
 
@@ -80,21 +70,18 @@ const About = () => {
           </h1>
           <div className={`text-base text-justify flex justify-end my-6`}>
             <p className="w-1/2">
-            With over four years of experience as a MERN Stack Developer, I specialize in building performant, user-focused digital experiences. While I’ve recently expanded into{" "}
-  <span style={{ color: theme.accent }}>Product Management</span>, my foundation remains in frontend development, where I bring designs to life through clean, accessible, and responsive code.
-
+            With over four years of experience <span style={{ color: theme.accent }}>building websites and digital tools</span>, I focus on creating smooth, easy-to-use online experiences that help people and businesses succeed. While my background is in <span style={{ color: theme.accent }}>web development</span>, turning ideas and designs into working websites. I have also grown my skills in <span style={{ color: theme.accent }}>managing projects</span> to ensure every product truly meets users’ needs.
             </p>
           </div>
 
           <div className={`text-base flex my-6`}>
             <p className="w-1/2 text-justify">
-            I’m the founder of <span style={{ color: theme.accent }}>Building Bloques Creative Studio</span>, a digital and visual studio where I lead multidisciplinary teams to design and develop web products and creative tools for brands and businesses. My role spans product direction, UX thinking, and frontend execution, giving me a well-rounded view of how great digital experiences come together.
+            I’m the founder of <span style={{ color: theme.accent }}>Building Bloques Creative Studio</span>, where I lead teams that design and build custom digital solutions for brands and businesses. From shaping ideas to delivering the final product, I handle everything to make sure the end result is effective, visually appealing, and user-friendly.
             </p>
           </div>
           <div className={`text-base flex justify-end my-6 text-left`}>
             <p className="w-1/2">
-            I’m currently open to roles as a <span style={{ color: theme.accent }}>Frontend Developer</span>, with an interest in contributing to teams that value both great design and product thinking. I’m also open to hybrid or product-focused roles, especially where I can bridge the gap between users, design, and engineering.
-
+            I’m currently open to opportunities as a <span style={{ color: theme.accent }}>Frontend Developer</span>, where I can help teams create great products that people love to use. I’m also interested in roles that combine product management and design, especially where I can help connect the dots between what users want, how a product looks, and how it’s built.
             </p>
           </div>
         </div>
