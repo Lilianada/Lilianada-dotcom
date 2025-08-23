@@ -63,14 +63,14 @@ const Collab = () => {
 
               <div className="absolute bottom-6 right-6 flex gap-3">
                 <a href={`mailto:Lilianokeke.ca@gmail.com?subject=Interested in ${option.title}&body=Hi Lilian,%0D%0A%0D%0AI'm interested in the ${option.title} package (${option.price}).%0D%0A%0D%0ALet's discuss how we can work together.`}
-                   className="bg-transparent border p-2 rounded-full h-10 w-10 flex items-center justify-center transition-all duration-500 hover:scale-110 opacity-0 group-hover:opacity-100"
+                   className="bg-transparent border p-2 rounded-full h-10 w-10 flex items-center justify-center transition-all duration-500 hover:scale-110 lg:opacity-0 lg:group-hover:opacity-100"
                    style={{ borderColor: theme.accent, color: theme.accent }}>
                   <GoArrowUpRight size={20} />
                 </a>
                 <a href="https://cal.com/lilian-okeke-s3usyz/45min"
                    target="_blank"
                    rel="noreferrer"
-                   className="bg-transparent border p-2 rounded-full h-10 w-10 flex items-center justify-center transition-all duration-500 hover:scale-110 opacity-0 group-hover:opacity-100"
+                   className="bg-transparent border p-2 rounded-full h-10 w-10 flex items-center justify-center transition-all duration-500 hover:scale-110 lg:opacity-0 lg:group-hover:opacity-100"
                    style={{ borderColor: theme.accent, color: theme.accent }}>
                   <BsCalendarCheck size={18} />
                 </a>
