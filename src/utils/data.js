@@ -1,9 +1,15 @@
 export const experiences = [
     {
+        period: 'July 2025 - Present',
+        company: 'PayInvert',
+        role: 'Technical Product Manager',
+        description: 'Currently responsible for leading the end-to-end execution of technology-driven projects, coordinating product development initiatives, and managing customer onboarding journeys. I serve as the link between engineering, product, and client-facing teams to ensure seamless delivery of business solutions that meet client needs and support the company’s strategic goals.'
+    },
+    {
         period: 'Apr 2022 - Present',
         company: 'Building Bloques Creative Studio',
         role: 'Product Manager',
-        description: 'Currently leading the team at BBCS where I drive the development of strategies that align user needs with business objectives, cultivating a culture of teamwork and creative problem-solving to enhance product offerings and improve user experience.'
+        description: 'Leading the team at BBCS where I drive the development of strategies that align user needs with business objectives, cultivating a culture of teamwork and creative problem-solving to enhance product offerings and improve user experience.'
     },
     {
         period: 'Jan 2023 – Apr 2025',
@@ -13,7 +19,7 @@ export const experiences = [
 
     },
     {
-        period: 'Mar 2023 – Jan 2025',
+        period: 'July 2022 – Jan 2025',
         company: 'Supreme Marketing Limited',
         role: 'Lead Frontend Developer',
         description: `Served as the Lead Developer on a web-based fintech investment platform used by multiple clients across Europe. Built and maintained the entire frontend, focusing on user flows that enabled the purchase of bonds, fixed-term deposits, IPOs, and crypto products. While transactions were processed off-platform, the app managed transaction details and provided users with a seamless interface for exploring, selecting, and initiating investments. Worked closely with backend engineers and stakeholders in an Agile environment to deliver a scalable, high-performing product tailored to client needs.`
@@ -26,6 +32,33 @@ export const experiences = [
     },
 ];
 
+export const collabOptions = [
+    {
+        title: 'Full-Scale Application Development',
+        hours: '30 hours/week',
+        type: 'Part-Time',
+        price: '$3,000/month',
+        category: 'Services',
+        skills: ['UI Design', 'Development', 'API Integration']
+    },
+    {
+        title: 'Full-Stack JavaScript Developer',
+        hours: '40 hours/week',
+        type: 'Full-Time',
+        price: '$6,000/month',
+        category: 'Proficient with',
+        skills: ['React.js', 'Next.js', 'Node.js', 'Express.js']
+    },
+    {
+        title: 'Technical Product Manager',
+        hours: '40 hours/week',
+        type: 'Full-Time',
+        price: '$8,000/month',
+        category: 'Skilled with',
+        skills: ['ClickUp', 'Asana', 'Jira', 'Google Workspace']
+    }
+];
+
 export const projects = [
     {
         name: 'NoteIt-Down',
@@ -35,25 +68,11 @@ export const projects = [
         link: 'https://notes.lilyslab.xyz/'
     },
     {
-        name: 'Mini-App',
-        tags: 'Minimalist Platform for Reading and Writing',
-        description: 'MINI is a clean, lightweight web app where users can write, publish, and read articles without the distractions of traditional platforms. Like medium but lighter and distraction free.',
-        image: '',
-        link: 'https://mini.lilyslab.xyz/'
-    },
-    {
         name: 'Minispace',
-        tags: 'Personal Site Builder',
+        tags: 'Minimal Site Builder',
         description: 'Minispace is a lightweight, minimal, personal site builder made for anyone who wants to carve out a little space online. Whether you’re journaling your thoughts, building a digital garden, archiving your school projects, or starting a tiny fan site — you can do it here, simply and beautifully.',
         image: '',
         link: 'https://minispace.dev/'
-    },
-    {
-        name: 'GetRoastedOnline',
-        tags: 'Online Duel Chat Platform',
-        description: 'GetRoastedOnline is a platform for gamified verbal duels where users can engage in online duels with friends. It brings structure and competition to the art of roasting with time-bound verbal duels and community voting.',
-        image: '',
-        link: 'https://getroastedonline.vercel.app/'
     },
     {
         name: 'UpMonie',
@@ -61,6 +80,20 @@ export const projects = [
         description: 'UpMonie is a mobile-first platform designed to help users automate savings and investment through AI-powered recommendations. The platform ensures intelligent financial planning, goal-based savings, and diversified investment opportunities tailored to user financial behavior and goals.',
         image: '/image/upmonie.png',
         link: 'https://codedbabe.notion.site/Upmonie-AI-Powered-Fintech-Startup-192f441cd2fd8049b9f8d575efc08cf6?pvs=4'
+    },
+    {
+        name: 'Apex Media',
+        tags: 'Business Landing Page',
+        description: 'Apex Media works specializes in creating impactful brand identities for businesses worldwide',
+        image: '',
+        link: 'https://apexmedia.vercel.app/'
+    },
+    {
+        name: 'Braindump',
+        tags: 'Personal Knowledge Management App',
+        description: 'Braindump is a personal knowledge management tool designed to help users capture, organize, and retrieve their ideas and information effortlessly.',
+        image: '',
+        link: 'https://braindump.lilyslab.xyz/'
     },
     {
         name: 'Firmco Admin',
@@ -78,10 +111,24 @@ export const projects = [
     },
     {
         name: 'BeBlended',
-        tags: 'Web Application',
+        tags: 'Hair Booking Web App',
         description: 'BeBlended is an online platform connecting Black clients with specialized hairstylists. As a developer, my focus was on building key features for a seamless experience for clients, stylists, and administrators.',
         image: '/image/project-screenshot3.png',
         link: 'https://www.beblended.ca/'
+    },
+    {
+        name: 'GetRoastedOnline',
+        tags: 'Online Duel Chat Platform',
+        description: 'GetRoastedOnline is a platform for gamified verbal duels where users can engage in online duels with friends. It brings structure and competition to the art of roasting with time-bound verbal duels and community voting.',
+        image: '',
+        link: 'https://getroastedonline.vercel.app/'
+    },
+    {
+        name: 'Building Bloques',
+        tags: 'Business Landing Page',
+        description: 'This is the landing page for Building Bloques Creative Studio. My boutique creative studio which offers customizable templates and a user-friendly interface for businesses to establish their online presence quickly and also ongoing support and maintenance. We provide custom services and solutions tailored to each client\'s needs.',
+        image: '',
+        link: 'https://buildingbloques.com/'
     },
 ];
 

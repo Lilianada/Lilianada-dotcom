@@ -76,7 +76,7 @@ const About = () => {
 
           <div className={`text-base flex my-6`}>
             <p className="w-1/2 text-justify">
-            I’m the founder of <span style={{ color: theme.accent }}>Building Bloques Creative Studio</span>, where I lead teams that design and build custom digital solutions for brands and businesses. From shaping ideas to delivering the final product, I handle everything to make sure the end result is effective, visually appealing, and user-friendly.
+            I’m the founder of <a href="https://buildingbloques.com" style={{ color: theme.accent }}>Building Bloques Creative Studio</a>, where I lead teams that design and build custom digital solutions for brands and businesses. From shaping ideas to delivering the final product, I handle everything to make sure the end result is effective, visually appealing, and user-friendly.
             </p>
           </div>
           <div className={`text-base flex justify-end my-6 text-left`}>
