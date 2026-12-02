@@ -70,13 +70,13 @@ const About = () => {
           </h1>
           <div className={`text-base text-justify flex justify-end my-6`}>
             <p className="w-1/2">
-            With over four years of experience <span style={{ color: theme.accent }}>building websites and digital tools</span>, I focus on creating smooth, easy-to-use online experiences that help people and businesses succeed. While my background is in <span style={{ color: theme.accent }}>web development</span>, turning ideas and designs into working websites. I have also grown my skills in <span style={{ color: theme.accent }}>managing projects</span> to ensure every product truly meets users’ needs.
+             I lift twice my body weight in the gym. At work, I bring the same consistency to building websites and web apps people actually enjoy using. With over four years of experience <span style={{ color: theme.accent }}>building websites and digital tools</span>, I focus on creating smooth, easy-to-use online experiences that help people and businesses succeed. 
             </p>
           </div>
 
           <div className={`text-base flex my-6`}>
             <p className="w-1/2 text-justify">
-            I’m the founder of <a href="https://buildingbloques.com" style={{ color: theme.accent }}>Building Bloques Creative Studio</a>, where I lead teams that design and build custom digital solutions for brands and businesses. From shaping ideas to delivering the final product, I handle everything to make sure the end result is effective, visually appealing, and user-friendly.
+            I started in <span style={{ color: theme.accent }}>web development</span> and spent time on the <span style={{ color: theme.accent }}>product side</span> too. Now I build interfaces knowing why each screen exists and who it's for.
             </p>
           </div>
           <div className={`text-base flex justify-end my-6 text-left`}>

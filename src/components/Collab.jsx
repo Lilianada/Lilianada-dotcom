@@ -1,104 +1,91 @@
 import React from "react";
 import { useTheme } from "../context/ThemeContext";
 import { GoArrowUpRight } from "react-icons/go";
-import { BsCalendarCheck } from "react-icons/bs";
-import { collabOptions } from "../utils/data";
+import { site } from "../utils/data";
+import SectionHeading from "./SectionHeading";
 
-const Collab = () => {
+const services = [
+  {
+    title: "A website that earns its keep.",
+    text: "It says what you do in a few seconds and makes it easy for the right people to contact you, book or buy.",
+  },
+  {
+    title: "A web app or dashboard.",
+    text: "Booking flows, client portals, admin tools: the parts of your business your customers and team use every day.",
+  },
+  {
+    title: "A finish line.",
+    text: "A React or Next.js app that's half-built, slow or hard to use, and needs someone to get it over the line.",
+  },
+];
+
+const Link = ({ href, children, external, download, color }) => (
+  <a
+    href={href}
+    {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
+    {...(download ? { download } : {})}
+    className="inline-flex items-center gap-1 font-semibold hover:gap-2 transition-all duration-300"
+    style={{ color }}
+  >
+    {children}
+    <GoArrowUpRight size={16} aria-hidden="true" />
+  </a>
+);
+
+const Collab = ({ id }) => {
   const { theme } = useTheme();
-  
+
   return (
     <section className="lg:mb-32">
-      <div id="collab" className="lg:min-h-screen">
-        <div className="lg:hidden grid items-center col-span-2 grid-cols-[auto_1fr] gap-4 mb-12">
-          <h2 className="text-[20px] leading-[36px] font-semibold text-left">
-            <span className="opacity-70">Collab </span>
-            <span style={{ color: theme.primaryText }}>With Me</span>
-          </h2>
-          <span className="inline-block h-[1.5px] bg-current opacity-50 transition-all duration-300 w-full" />
-        </div>
+      <div id={id}>
+        <SectionHeading muted="Work" main="with me" />
 
-        <h2 className="hidden lg:block text-[70px] font-[900] leading-[70px] mb-12 w-3/4">
-          <span className="opacity-70">Work </span>
-          <span style={{ color: theme.primaryText }}>With Me</span>
-        </h2>
-
-        <p className="text-base opacity-80 mb-12 lg:w-3/4">
-          Looking to build your next project or strengthen your team? Collaborate with me to bring your ideas to life with expert skills and dedication.
-        </p>
-
-        <div className="space-y-4 lg:space-y-8">
-          {collabOptions.map((option, index) => (
-            <div key={index}
-                 className="group relative p-6 lg:p-8 rounded-xl transition-all duration-300 hover:shadow-lg overflow-hidden"
-                 style={{ backgroundColor: `${theme.accent}10` }}>
-              <div className="relative z-10">
-                <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-8">
-                  <h3 className="text-lg lg:text-xl font-semibold transition-colors duration-300" style={{ color: theme.accent }}>
-                    {option.title}
-                  </h3>
-                  <div className="flex items-center gap-2 text-base">
-                    <span className="font-semibold">{option.hours}</span>
-                    <span className="px-2 py-1 rounded text-sm" style={{ backgroundColor: `${theme.accent}20` }}>
-                      {option.type}
-                    </span>
-                  </div>
-                </div>
-                
-                <div className="space-y-4 mt-4 opacity-80">
-                  <p className="font-medium">{option.category}:</p>
-                  <ul className="ml-6 space-y-2 list-disc marker:text-accent">
-                    {option.skills.map((skill, skillIndex) => (
-                      <li key={skillIndex}>{skill}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              <div className="mt-4 bg-opacity-90 px-4 py-2 rounded-md w-fit" style={{ backgroundColor: `${theme.accent}15` }}>
-                <span className="text-lg font-semibold whitespace-nowrap">
-                  Starting from {option.price}
-                </span>
-              </div>
-
-              <div className="absolute bottom-6 right-6 flex gap-3">
-                <a href={`mailto:Lilianokeke.ca@gmail.com?subject=Interested in ${option.title}&body=Hi Lilian,%0D%0A%0D%0AI'm interested in the ${option.title} package (${option.price}).%0D%0A%0D%0ALet's discuss how we can work together.`}
-                   className="bg-transparent border p-2 rounded-full h-10 w-10 flex items-center justify-center transition-all duration-500 hover:scale-110 lg:opacity-0 lg:group-hover:opacity-100"
-                   style={{ borderColor: theme.accent, color: theme.accent }}>
-                  <GoArrowUpRight size={20} />
-                </a>
-                <a href="https://cal.com/lilian-okeke-s3usyz/45min"
-                   target="_blank"
-                   rel="noreferrer"
-                   className="bg-transparent border p-2 rounded-full h-10 w-10 flex items-center justify-center transition-all duration-500 hover:scale-110 lg:opacity-0 lg:group-hover:opacity-100"
-                   style={{ borderColor: theme.accent, color: theme.accent }}>
-                  <BsCalendarCheck size={18} />
-                </a>
-              </div>
+        <div className="space-y-10 text-sm lg:text-base leading-7">
+          <div className="p-6 lg:p-8 rounded-xl" style={{ backgroundColor: `${theme.accent}10` }}>
+            <h3 className="text-lg lg:text-xl font-semibold mb-3" style={{ color: theme.accent }}>
+              Hiring?
+            </h3>
+            <p className="opacity-90">
+              I'm looking for a frontend engineering role on a small, friendly
+              team, {site.location}. I'm a good fit if you need someone who can
+              turn designs into solid, easy-to-use React or Next.js interfaces
+              and work comfortably with product and design.
+            </p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4">
+              <Link color={theme.accent} href={site.cvLink} download="Lilian-Okeke-CV.pdf">Download my CV</Link>
+              <Link color={theme.accent} href={`mailto:${site.email}`}>Email me</Link>
             </div>
-          ))}
-        </div>
+          </div>
 
-        <div className="mt-8 lg:mt-12">
-          <p className="text-base opacity-80 lg:w-3/4">
-            Have no idea what you want yet, schedule a call with me at your convenience or write me an email. I reply within an hour.
-          </p>
-          <div className="flex gap-4 mt-2">
-            <a href="mailto:Lilianokeke.ca@gmail.com"
-               className="text-base lg:text-lg font-semibold flex items-center gap-2 hover:gap-3 transition-all duration-300"
-               style={{ color: theme.accent }}>
-              Email me
-              <GoArrowUpRight size={20} />
-            </a>
-            <span style={{ color: theme.accent }}>or</span>
-            <a href="https://cal.com/lilian-okeke-s3usyz/45min"
-               target="_blank"
-               rel="noreferrer"
-               className="text-base lg:text-lg font-semibold flex items-center gap-2 hover:gap-3 transition-all duration-300"
-               style={{ color: theme.accent }}>
-              Book a call
-              <BsCalendarCheck size={18} />
-            </a>
+          <div className="p-6 lg:p-8 rounded-xl" style={{ backgroundColor: `${theme.accent}10` }}>
+            <h3 className="text-lg lg:text-xl font-semibold mb-3" style={{ color: theme.accent }}>
+              Have something to build?
+            </h3>
+            <p className="opacity-90">
+              Through my studio,{" "}
+              <a href={site.studioLink} target="_blank" rel="noreferrer" className="underline">
+                Building Bloques
+              </a>
+              , I work with a few founders and small businesses at a time. I've
+              built for teams in finance, health, fashion and fitness, and the
+              work usually falls into one of these:
+            </p>
+            <ul className="mt-3 ml-5 space-y-2 list-disc opacity-90">
+              {services.map((s) => (
+                <li key={s.title}>
+                  <strong>{s.title}</strong> {s.text}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 opacity-90">
+              Send me a few lines about what you're working on. Within two
+              working days, I'll reply with questions, a rough timeline and a
+              ballpark price.
+            </p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4">
+              <Link color={theme.accent} href={`mailto:${site.email}`}>Email me</Link>
+              <Link color={theme.accent} href={site.calLink} external>Book a call</Link>
+            </div>
           </div>
         </div>
       </div>

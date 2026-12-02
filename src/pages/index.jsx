@@ -5,7 +5,6 @@ import About from "../components/About";
 import Experience from "../components/Experience";
 import Projects from "../components/Projects";
 import Stack from "../components/Stack";
-import Now from "../components/Now";
 import Contact from "../components/Contact";
 import { useTheme } from "../context/ThemeContext";
 import Footer from "../components/Footer";
@@ -38,15 +37,15 @@ const Home = () => {
           transition={{ duration: 0.5 }}
         >
           <Header />
-          <div className="grid gap-32" 
-          >
-            <About />
-            <Experience />
-            <Projects />
-            <Stack />
-            <Collab />
+          <main className="grid gap-32">
+            <About id="about" />
+            <Experience id="experience" />
+            <Projects id="projects" />
+            <Stack id="tools" />
+            <Collab id="work-with-me" />
+            <Contact id="contact" />
             <Footer />
-          </div>
+          </main>
           <PurchaseButton />
           <ThemeToggleButton />
         </motion.div>
@@ -64,8 +63,8 @@ const Home = () => {
           <Header />
         </div>
 
-        <div
-          className="w-[50%] overflow-y-auto p-6 s container opacity-0 transition-opacity duration-500 animate-fade-in"
+        <main
+          className="w-[50%] overflow-y-auto p-6 container"
           style={{
             backgroundColor:
               theme.background === "#242424" ? "#242424" : theme.background,
@@ -75,29 +74,29 @@ const Home = () => {
           <Section id="desktop-about">
             <About />
           </Section>
-          <Section id="desktop-experiences">
+          <Section id="desktop-experience">
             <Experience />
           </Section>
           <Section id="desktop-projects">
             <Projects />
           </Section>
-          <Section id="desktop-stacks">
+          <Section id="desktop-tools">
             <Stack />
           </Section>
-          <Section id="desktop-collab">
+          <Section id="desktop-work-with-me">
             <Collab />
           </Section>
           <Section id="desktop-contact">
             <Contact />
           </Section>
           <Footer />
-        </div>
+        </main>
 
         <div className="w-[30%] bg-gray-100 flex items-center justify-center relative">
           <div className="h-full w-full absolute inset-0">
             <img
               src="./image/profile.JPG"
-              alt="Lilian Ada"
+              alt="Lilian Okeke"
               className="object-cover h-full w-full absolute top-0 left-0 opacity-80"
             />
             <div

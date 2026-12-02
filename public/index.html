@@ -3,34 +3,88 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#242424" />
+    <title>Lilian Okeke — Frontend Engineer</title>
     <meta
       name="description"
-      content="This is a Portfolio Website for Lilian Ada, Designed and Built by Building Bloques Creative Studio."
+      content="Frontend engineer building clear, easy-to-use websites and web apps with React, Next.js and TypeScript. Open to frontend roles and select client projects."
     />
-    <link
-      rel="icon"
-      type="image/png"
-      href="%PUBLIC_URL%/favicon-96x96.png"
-      sizes="96x96"
+    <meta name="author" content="Lilian Okeke" />
+    <link rel="canonical" href="https://lilianada.com/" />
+
+    <!-- Open Graph / link previews (LinkedIn, WhatsApp, Slack, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lilianada.com/" />
+    <meta property="og:site_name" content="Lilian Okeke" />
+    <meta property="og:title" content="Lilian Okeke — Frontend Engineer" />
+    <meta
+      property="og:description"
+      content="Frontend engineer building clear, easy-to-use websites and web apps with React, Next.js and TypeScript. Open to frontend roles and select client projects."
     />
+    <meta property="og:image" content="https://lilianada.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lilian Okeke, Frontend Engineer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lilian Okeke — Frontend Engineer" />
+    <meta
+      name="twitter:description"
+      content="Frontend engineer building clear, easy-to-use websites and web apps with React, Next.js and TypeScript."
+    />
+    <meta name="twitter:image" content="https://lilianada.com/og-image.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Lilian Okeke",
+        "jobTitle": "Frontend Engineer",
+        "url": "https://lilianada.com/",
+        "sameAs": [
+          "https://linkedin.com/in/lilianada",
+          "https://github.com/lilianada"
+        ]
+      }
+    </script>
+
+    <link rel="icon" type="image/png" href="%PUBLIC_URL%/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="%PUBLIC_URL%/favicon.svg" />
     <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico" />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="%PUBLIC_URL%/apple-touch-icon.png"
-    />
+    <link rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/apple-touch-icon.png" />
     <link rel="manifest" href="%PUBLIC_URL%/site.webmanifest" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <link rel="preload" href="fonts/schibsted-grotesk-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-
-
-    <title>Lilian Ada's Portfolio Website</title>
   </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
+  <body style="background-color: #242424; color: #ffffff">
+    <div id="root">
+      <!--
+        Static fallback: crawlers, link previews and visitors without
+        JavaScript read this. React replaces it as soon as the app loads.
+        Keep it in sync with the copy in src/.
+      -->
+      <main style="max-width: 42rem; margin: 0 auto; padding: 2rem 1rem; font-family: system-ui, sans-serif; line-height: 1.7">
+        <h1>Hi, I'm Lilian Okeke.</h1>
+        <p><strong>Frontend engineer. I build websites and web apps that are clear, calm and easy to use.</strong></p>
+        <p>I'm Lily. For the past four years I've been building for the web: fintech dashboards, booking platforms, business websites and a few tools of my own.</p>
+        <p>I started as a frontend developer and spent time on the product side too, as a product and project manager. These days I mostly work in React, Next.js and TypeScript.</p>
+        <p>Right now: I'm open to frontend engineering roles (remote or Abuja/Lagos), and I take on a small number of website and web app projects for businesses.</p>
+
+        <h2>Selected work</h2>
+        <ul>
+          <li><a href="https://minispace.dev/" style="color: #F5BF6A">Minispace</a>: a small, simple site builder (own product)</li>
+          <li><a href="https://notes.lilyslab.xyz/" style="color: #F5BF6A">NoteIt-Down</a>: a markdown note-taking app (Next.js 15, TypeScript)</li>
+          <li>Firmco: a two-sided portfolio management platform (React, Tailwind, Firebase)</li>
+          <li><a href="https://www.beblended.ca/" style="color: #F5BF6A">BeBlended</a>: a hairstylist booking platform (client work)</li>
+          <li><a href="https://apexmedia.vercel.app/" style="color: #F5BF6A">Apex Media</a>: a branding studio website (client work)</li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p>
+          <a href="mailto:lilianokeke.ca@gmail.com" style="color: #F5BF6A">Email</a> ·
+          <a href="https://linkedin.com/in/lilianada" style="color: #F5BF6A">LinkedIn</a> ·
+          <a href="https://github.com/lilianada" style="color: #F5BF6A">GitHub</a> ·
+          <a href="/Lilian-Okeke-CV.pdf" download style="color: #F5BF6A">CV (PDF)</a>
+        </p>
+      </main>
+    </div>
     <script>
       // Disable right-click context menu
       document.addEventListener('contextmenu', (e) => e.preventDefault());
@@ -38,7 +92,7 @@
       // Disable Inspect Element shortcuts
       document.addEventListener('keydown', (e) => {
         if (
-          e.key === 'F12' || 
+          e.key === 'F12' ||
           (e.ctrlKey && e.shiftKey && ['I', 'C', 'J'].includes(e.key))
         ) {
           e.preventDefault();
@@ -46,6 +100,4 @@
       });
     </script>
   </body>
-  
 </html>
- 
